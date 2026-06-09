@@ -1,0 +1,7 @@
+﻿Order_ID,Order_Date,Customer_ID,Customer_Name,Category,Product,Quantity,Price,Sales,Profit,Region
+1001,1/5/2024,C001,Rahul Sharma,Electronics,Mobile,2,15000,30000,4000,North
+1002,1/6/2024,C002,Pooja Verma,Furniture,Chair,4,2500,10000,2000,West
+1003,1/7/2024,C003,Amit Singh,Electronics,Laptop,1,55000,55000,7000,South
+1004,1/8/2024,C001,Rahul Sharma,Clothing,T-Shirt,5,500,2500,800,North
+1005,1/10/2024,C004,Neha Gupta,Furniture,Table,1,12000,12000,3000,East
+1006,1/12/2024,C005,Arjun Mehta,Clothing,Jeans,3,2000,6000,1500,West

@@ -1,0 +1,7 @@
+STUDENT PERFORMANCE REPORT
+
+Average Percentage: 75.43333333333334
+Highest Percentage: 92.66666666666667
+Lowest Percentage: 50.0
+Standard Deviation: 13.22207749687368
+Correlation: 0.951103189329589
